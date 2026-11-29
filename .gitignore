@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+src/telegram_ai_bot./__pycache__/
+
+# Virtual environments
+.venv
+
+.env
+
+#Ruff
+.ruff_cache/
